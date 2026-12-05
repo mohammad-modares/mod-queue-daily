@@ -82,9 +82,9 @@ unpublished until the hackathon ends. Upload + playtest only.
 
 ## Demo
 
-- App listing: https://developers.reddit.com/apps/mod-queue-daily
-- Demo post: _(add the link to the public demo post here)_
-- Demo video: _(add the <1 min YouTube link here)_
+- App listing: https://developers.reddit.com/apps/daily-mod-queue
+- Demo post: https://www.reddit.com/r/daily_mod_queue/comments/1ydflv1/mod_queue_daily_dec_5_2026/
+- Demo video: https://www.youtube.com/watch?v=uyOa6gqfOYw
 
 ## License
 
